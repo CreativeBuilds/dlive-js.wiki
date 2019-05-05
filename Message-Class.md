@@ -2,7 +2,7 @@
 # Message Class
 
 ***
-Can be found inside of a [message](https://needtoaddalinkhere.com) object
+Can be found by listening to messages of a channel.
 ```javascript
 const Message = require("dlive-js/src/classes/Message");
 new Message(dliveMessageObject, streamerBlockchainusername, permissionObj) // Returns a dlive-js Message Object
