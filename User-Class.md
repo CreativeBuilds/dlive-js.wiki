@@ -2,7 +2,7 @@
 # User Class
 
 ***
-Can be found inside of a [message](https://needtoaddalinkhere.com) object
+Can be found inside of a [Message](https://github.com/CreativeBuilds/dlive-js/wiki/Message-Class) object
 ```javascript
 const User = require("dlive-js/src/classes/User");
 new User(dliveUserObject, permissionObj) // Returns a dlive-js User object
