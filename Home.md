@@ -23,4 +23,4 @@ dlive.listenToChat('creativebuilds').then(messages => {
 
 This will create a basic bot for you to mess around with. If you want more in depth information on the actual variables and functions you can run from the classes. 
 
-**Get started with further in-depth coder stuff you may be interested in [code](https://github.com/CreativeBuilds/dlive-js/wiki/DLive-Class)**
+**Get started with further in-depth coder stuff you may be interested in [here](https://github.com/CreativeBuilds/dlive-js/wiki/DLive-Class)**
