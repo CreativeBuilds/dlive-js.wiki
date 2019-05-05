@@ -4,7 +4,7 @@
 ***
 ```javascript
 const DLive = require("dlive-js");
-new DLive ({authKey, ?blockchainPrivKey}) // Returns a dlive-js Channel Object
+new DLive ({authKey, ?blockchainPrivKey}) // Returns a dlive-js Object
 ```
 
 ***
