@@ -28,3 +28,5 @@ new User(dliveUserObject, permissionObj) // Returns a dlive-js User object
 | timeout | Function(streamerDliveUsername) -> Promise| Takes a channel username and times the userout for 5 minutes |
 | mod | Function() -> Promise| mods the current user in the channel of the account thats signed into. |
 | unmod | Function() -> Promise| unmods the current user in the channel of the account thats signed into. |
+| mute | Function(streamerBlockchainUsername) -> Promise| Bans the user from chat and deletes their messages |
+| unmute | Function(streamerBlockchainUsername) -> Promise| Pardons the User from chat if they've been banned |
