@@ -29,3 +29,5 @@ new Channel({dliveUsername, blockchainUsername, User}, permissionObj) // Returns
 | getChatroomInfo | Function() -> Promise(chatroomInfo) | returns promise of raw data from dlive after trying to get current chatroom info |
 | getIsLive | Function() -> Promise(Boolean)| returns promise of a boolean value if the stream is live or not |
 | getViewers | Function() -> Promise(Integer)| returns promise of how many viewers are in stream |
+| muteUser | Function(blockchainUsername) -> Promise()| returns promise result from dlive after trying to ban user in chat (have to be mod)|
+| unmuteUser | Function(blockchainUsername) -> Promise()| returns promise result from dlive after trying to unban/pardon user in chat (have to be mod)|
