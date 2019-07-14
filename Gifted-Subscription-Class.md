@@ -5,7 +5,7 @@
 Can be found from listening to messages.
 ```javascript
 const GiftedSubscription = require("dlive-js/src/classes/GiftedSubscription");
-new GiftedSubscription(dliveMessageObject, streamerBlockchainusername, permissionObj) // Returns a dlive-js GiftObject
+new GiftedSubscription(dliveMessageObject, streamerBlockchainusername, permissionObj) // Returns a dlive-js GiftedSubscription Obj
 ```
 
 ***
