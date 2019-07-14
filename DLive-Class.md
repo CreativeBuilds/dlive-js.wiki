@@ -13,6 +13,8 @@ new DLive ({authKey, ?blockchainPrivKey}) // Returns a dlive-js Object
 |--|--|--|
 | authKey | string | the authKey that is passed in on initiation |
 | ?blockchainPrivKey| string | The wallet key for your account that you want to send lino from **Not needed if you don't want to send Lino** |
+| ?timerInterval | number DEFAULT: 2100 | Time in milliseconds between message **(note if you have a bot account, I would set this lower to around 50-100ms not 0 as that can cause some issues.)** |
+| ?splitAt | number DEFUALT: 140 | If you attempt to send a message longer than the splitAt length, it will split the message after `x` amount of characters. **(note if you have a bot account, you can set this to 500)** |
 | permissionObj| PermissionObj | contains authKey and blockchainPrivKey if you passed it in on initiation |
 | sender| string | the blockchainUsername of the account you want to send lino with. |
 ***
