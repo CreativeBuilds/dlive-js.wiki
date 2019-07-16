@@ -22,7 +22,7 @@ new Message(dliveMessageObject, streamerBlockchainusername, streamerDliveUsernam
 | roomRole| string | the role of the user who sent the message in the room |
 | role | string | the role of the user on dlive
 | isEmote | boolean | returns true if the message is an emote or not
-
+| isSubscribing | boolean | returns true if the user who sent the message is subbed to the channel or not
 ***
 ## Functions
 | name | returns | description |
